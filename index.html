@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BWBMart Demo</title>
+  <link href='https://fonts.googleapis.com/css?family=Inter' rel='stylesheet'>
+
+    <script src="https://cdn.amplitude.com/script/282aa48585317e8704fa34852e420a75.js"></script>
+  <script>
+    window.amplitude.add(window.sessionReplay.plugin({sampleRate: 1}));
+    window.amplitude.init('282aa48585317e8704fa34852e420a75', {
+      "fetchRemoteConfig": true,
+      "autocapture": true
+    });
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8f9fa;
+      color: #2C3E50;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 16px;
+      color: #1A6B8A;
+    }
+
+    p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin-bottom: 40px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .btn-container {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn {
+      padding: 16px 36px;
+      font-size: 1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn-primary {
+      background-color: #1A6B8A;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background-color: #134F6B;
+    }
+
+    .btn-secondary {
+      background-color: #F4A726;
+      color: white;
+    }
+
+    .btn-secondary:hover {
+      background-color: #d4891a;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to BWBMart</h1>
+  <p>
+    Create Business Growth via Process, Operations, Software, and Implementation.  
+BWB Mart enables emerging and modern companies to develop operationally mature systems using software based teams, customer intelligence, implementation assistance, and workforce development.
+  </p>
+
+  <div class="btn-container">
+    <button class="btn btn-primary" id="signup-btn">Sign Up</button>
+    <button class="btn btn-secondary" id="demo-btn">Request Demo</button>
+  </div>
+
+</body>
+</html>
